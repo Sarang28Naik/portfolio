@@ -42,7 +42,8 @@ PORTFOLIO_DATA = {
             "description": "A smart chatbot that automates form collection and job-related processes. It interacts naturally with users, gathers structured information, and outputs it as JSON, making it ideal for recruitment, data collection, and workflow automation. Built with Python, Streamlit, and Hugging Face API, it demonstrates advanced AI integration, customizable logic, and a seamless user experience.",
             "technologies": ["Python", "Streamlit", "Hugging face", "Json"],
             "image": "project2.jpg",
-            "github_url": "https://github.com/Sarang28Naik/A-I-recruiter"
+            "github_url": "https://github.com/Sarang28Naik/A-I-recruiter",
+            "live_url": "https://sarang28naik-a-i-recruiter-streamlit-app-qnialf.streamlit.app"
         }
     ],
     
