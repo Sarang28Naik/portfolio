@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}Projects - {{ data.personal_info.name }}{% endblock %}
+
+{% block content %}
+<!-- Projects Hero -->
+<section class="page-hero">
+    <div class="container">
+        <h1 class="page-title">My Projects</h1>
+        <p class="page-subtitle">A showcase of my recent work and side projects</p>
+    </div>
+</section>
+
+<!-- Projects Filter -->
+<section class="projects-filter">
+    <div class="container">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="api">APIs</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Grid -->
+<section class="projects-showcase">
+    <div class="container">
+        <div class="projects-grid" id="projects-grid">
+            {% for project in data.projects %}
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <i class="fas fa-code"></i>
+                    <div class="project-overlay">
+                        <div class="project-actions">
+                            <a href="{{ project.github_url }}" target="_blank" rel="noopener" class="action-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="{{ project.live_url }}" target="_blank" rel="noopener" class="action-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">{{ project.title }}</h3>
+                    <p class="project-description">{{ project.description }}</p>
+                    <div class="project-technologies">
+                        {% for tech in project.technologies %}
+                        <span class="tech-tag">{{ tech }}</span>
+                        {% endfor %}
+                    </div>
+                    <div class="project-links">
+                        <a href="{{ project.github_url }}" target="_blank" rel="noopener" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="{{ project.live_url }}" target="_blank" rel="noopener" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Additional Projects -->
+<section class="additional-projects">
+    <div class="container">
+        <h2 class="section-title">Other Notable Work</h2>
+        <div class="mini-projects">
+            <div class="mini-project">
+                <h4>Weather App</h4>
+                <p>Real-time weather application with location services</p>
+                <div class="mini-tech">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">API</span>
+                </div>
+            </div>
+            <div class="mini-project">
+                <h4>Blog Platform</h4>
+                <p>Full-featured blogging platform with admin panel</p>
+                <div class="mini-tech">
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                </div>
+            </div>
+            <div class="mini-project">
+                <h4>Chat Application</h4>
+                <p>Real-time chat app with WebSocket integration</p>
+                <div class="mini-tech">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Socket.io</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Project CTA -->
+<section class="project-cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Interested in Working Together?</h2>
+            <p>I'm always excited to work on new projects and collaborate with others.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary">Start a Project</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

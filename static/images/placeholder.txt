@@ -1,0 +1,21 @@
+# Images Directory
+
+This directory is for storing your portfolio images. You can add:
+
+- profile.jpg - Your profile picture
+- project1.jpg - Screenshot of your first project
+- project2.jpg - Screenshot of your second project
+- project3.jpg - Screenshot of your third project
+- Any other images you want to use in your portfolio
+
+## Recommended Image Sizes
+
+- Profile image: 400x400px (square)
+- Project screenshots: 800x600px (4:3 ratio)
+- Hero background: 1920x1080px (16:9 ratio)
+
+## Image Formats
+
+Supported formats: JPG, PNG, WebP, SVG
+
+For best performance, use WebP format when possible.
